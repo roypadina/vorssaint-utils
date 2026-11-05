@@ -165,6 +165,8 @@ extension Strings {
         dimScreenOnLidCloseCaption: "合上機蓋時調暗畫面，打開時恢復亮度。",
         clamshellBatteryLimitTitle: "使用電池時，以下時間後睡眠",
         clamshellBatteryLimitCaption: "合上機蓋且未接電源時，在此時間後結束工作階段，讓 Mac 進入睡眠。",
+        sleepNowTitle: "立即睡眠",
+        sleepNowCaption: "立即讓 Mac 進入睡眠，並在喚醒後繼續目前的工作階段。",
 
         scrollSection: "捲動",
         invertMouseScroll: "反轉滑鼠捲動",

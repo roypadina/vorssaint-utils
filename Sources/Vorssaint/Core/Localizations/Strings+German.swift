@@ -165,6 +165,8 @@ extension Strings {
         dimScreenOnLidCloseCaption: "Dunkelt den Bildschirm ab, sobald der Deckel geschlossen wird, und stellt die Helligkeit beim Öffnen wieder her.",
         clamshellBatteryLimitTitle: "Ruhezustand im Akkubetrieb nach",
         clamshellBatteryLimitCaption: "Beendet die Sitzung bei geschlossenem Deckel ohne Netzteil nach dieser Zeit, damit der Mac in den Ruhezustand wechseln kann.",
+        sleepNowTitle: "Ruhezustand",
+        sleepNowCaption: "Versetzt den Mac sofort in den Ruhezustand und setzt die laufende Sitzung nach dem Aufwachen fort.",
 
         scrollSection: "Scrollen",
         invertMouseScroll: "Mausscrollen umkehren",

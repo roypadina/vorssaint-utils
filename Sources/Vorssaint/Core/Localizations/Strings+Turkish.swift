@@ -165,6 +165,8 @@ extension Strings {
         dimScreenOnLidCloseCaption: "Kapak kapandığında ekranı karartır, açıldığında parlaklığı geri getirir.",
         clamshellBatteryLimitTitle: "Pilde şu süreden sonra uyu",
         clamshellBatteryLimitCaption: "Kapak kapalıyken ve güç yokken, Mac’in uyuyabilmesi için oturumu bu süreden sonra sonlandırır.",
+        sleepNowTitle: "Şimdi uyut",
+        sleepNowCaption: "Mac’i hemen uyutur ve uyandığında geçerli oturumu sürdürür.",
 
         scrollSection: "Kaydırma",
         invertMouseScroll: "Fare kaydırmasını ters çevir",

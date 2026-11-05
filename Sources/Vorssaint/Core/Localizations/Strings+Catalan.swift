@@ -218,6 +218,8 @@ extension Strings {
         dimScreenOnLidCloseCaption: "Enfosqueix la pantalla en tancar la tapa i en restaura la brillantor en obrir-la.",
         clamshellBatteryLimitTitle: "Amb bateria, repòs després de",
         clamshellBatteryLimitCaption: "Amb la tapa tancada i sense alimentació, acaba la sessió passat aquest temps perquè el Mac pugui entrar en repòs.",
+        sleepNowTitle: "Posa en repòs ara",
+        sleepNowCaption: "Posa el Mac en repòs immediatament i reprèn la sessió actual quan es reactiva.",
         scrollSection: "Desplaçament",
         invertMouseScroll: "Desplaçament invers",
         invertMouseScrollCaption: "Inverteix la direcció de la roda del ratolí.",

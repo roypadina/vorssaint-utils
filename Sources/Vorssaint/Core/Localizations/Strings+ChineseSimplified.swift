@@ -165,6 +165,8 @@ extension Strings {
         dimScreenOnLidCloseCaption: "合盖时调暗显示器，开盖时恢复亮度。",
         clamshellBatteryLimitTitle: "使用电池时，以下时间后睡眠",
         clamshellBatteryLimitCaption: "合盖且未接电源时，在此时间后结束会话，让 Mac 进入睡眠。",
+        sleepNowTitle: "立即睡眠",
+        sleepNowCaption: "立即让 Mac 进入睡眠，并在唤醒后继续当前会话。",
 
         scrollSection: "滚动",
         invertMouseScroll: "反转鼠标滚动",

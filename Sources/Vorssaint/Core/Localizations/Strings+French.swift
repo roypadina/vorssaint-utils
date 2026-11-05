@@ -165,6 +165,8 @@ extension Strings {
         dimScreenOnLidCloseCaption: "Assombrit l’écran à la fermeture du couvercle et restaure la luminosité à l’ouverture.",
         clamshellBatteryLimitTitle: "Sur batterie, veille après",
         clamshellBatteryLimitCaption: "Couvercle fermé et sans alimentation, termine la session après ce délai pour que le Mac puisse se mettre en veille.",
+        sleepNowTitle: "Mettre en veille",
+        sleepNowCaption: "Met immédiatement le Mac en veille et reprend la session en cours au réveil.",
 
         scrollSection: "Défilement",
         invertMouseScroll: "Inverser le défilement de la souris",

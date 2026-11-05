@@ -162,6 +162,8 @@ extension Strings {
         dimScreenOnLidCloseCaption: "Dimt het beeldscherm bij sluiten en herstelt de helderheid bij openen.",
         clamshellBatteryLimitTitle: "Sluimer op batterij na",
         clamshellBatteryLimitCaption: "Beëindigt met gesloten beeldscherm en zonder netvoeding de sessie na deze tijd, zodat de Mac in de sluimerstand kan gaan.",
+        sleepNowTitle: "Sluimer nu",
+        sleepNowCaption: "Zet de Mac direct in de sluimerstand en hervat de huidige sessie na het ontwaken.",
 
         scrollSection: "Scrollen",
         invertMouseScroll: "Keer muisscrolrichting om",

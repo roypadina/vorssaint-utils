@@ -165,6 +165,8 @@ extension Strings {
         dimScreenOnLidCloseCaption: "ふたを閉じると画面を暗くし、開くと明るさを元に戻します。",
         clamshellBatteryLimitTitle: "バッテリー駆動時、スリープまで",
         clamshellBatteryLimitCaption: "ふたを閉じて電源がないとき、この時間が経つとセッションを終了し、Mac がスリープできるようにします。",
+        sleepNowTitle: "今すぐスリープ",
+        sleepNowCaption: "Mac をすぐにスリープさせ、スリープ解除後に現在のセッションを再開します。",
 
         scrollSection: "スクロール",
         invertMouseScroll: "マウスのスクロールを反転",
