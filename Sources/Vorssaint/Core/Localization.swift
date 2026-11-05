@@ -328,6 +328,8 @@ struct Strings {
     let dimScreenOnLidCloseCaption: String
     let clamshellBatteryLimitTitle: String
     let clamshellBatteryLimitCaption: String
+    let sleepNowTitle: String
+    let sleepNowCaption: String
 
     // MARK: Settings — mouse
     let scrollSection: String
@@ -1507,6 +1509,8 @@ extension Strings {
         dimScreenOnLidCloseCaption: "Escurece a tela quando a tampa fecha e restaura o brilho quando ela abre.",
         clamshellBatteryLimitTitle: "Suspender na bateria após",
         clamshellBatteryLimitCaption: "Com a tampa fechada e sem energia, encerra a sessão após esse tempo para que o Mac possa suspender.",
+        sleepNowTitle: "Suspender agora",
+        sleepNowCaption: "Suspende o Mac na hora e retoma a sessão atual depois que ele acordar.",
 
         scrollSection: "Rolagem",
         invertMouseScroll: "Inverter rolagem do mouse",
@@ -2645,6 +2649,8 @@ extension Strings {
         dimScreenOnLidCloseCaption: "Dims the display when the lid closes and brings the brightness back when it opens.",
         clamshellBatteryLimitTitle: "Sleep on battery after",
         clamshellBatteryLimitCaption: "With the lid closed and no power, ends the session after this long so the Mac can sleep.",
+        sleepNowTitle: "Sleep now",
+        sleepNowCaption: "Puts the Mac to sleep right away and resumes the current session after wake.",
 
         scrollSection: "Scrolling",
         invertMouseScroll: "Invert mouse scrolling",

@@ -165,6 +165,8 @@ extension Strings {
         dimScreenOnLidCloseCaption: "Pri zatvorení veka stmaví obrazovku a po otvorení vráti jas.",
         clamshellBatteryLimitTitle: "Na batérii uspať po",
         clamshellBatteryLimitCaption: "So zatvoreným vekom a bez napájania ukončí reláciu po tomto čase, aby Mac mohol prejsť do spánku.",
+        sleepNowTitle: "Uspať teraz",
+        sleepNowCaption: "Mac hneď uspí a po prebudení obnoví aktuálnu reláciu.",
 
         scrollSection: "Rolovanie",
         invertMouseScroll: "Obrátiť rolovanie myšou",

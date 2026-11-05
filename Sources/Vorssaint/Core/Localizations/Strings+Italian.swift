@@ -165,6 +165,8 @@ extension Strings {
         dimScreenOnLidCloseCaption: "Oscura lo schermo quando il coperchio si chiude e ripristina la luminosità alla riapertura.",
         clamshellBatteryLimitTitle: "In batteria, stop dopo",
         clamshellBatteryLimitCaption: "Con il coperchio chiuso e senza alimentazione, termina la sessione dopo questo tempo così il Mac può andare in stop.",
+        sleepNowTitle: "Stop ora",
+        sleepNowCaption: "Mette subito il Mac in stop e riprende la sessione in corso al risveglio.",
 
         scrollSection: "Scorrimento",
         invertMouseScroll: "Inverti lo scorrimento del mouse",

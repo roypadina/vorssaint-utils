@@ -165,6 +165,8 @@ extension Strings {
         dimScreenOnLidCloseCaption: "Atenúa la pantalla al cerrar la tapa y restaura el brillo al abrirla.",
         clamshellBatteryLimitTitle: "Con batería, reposo tras",
         clamshellBatteryLimitCaption: "Con la tapa cerrada y sin corriente, termina la sesión tras este tiempo para que el Mac pueda entrar en reposo.",
+        sleepNowTitle: "Reposo ahora",
+        sleepNowCaption: "Pone el Mac en reposo de inmediato y reanuda la sesión actual al activarse.",
 
         scrollSection: "Desplazamiento",
         invertMouseScroll: "Invertir el desplazamiento del ratón",
