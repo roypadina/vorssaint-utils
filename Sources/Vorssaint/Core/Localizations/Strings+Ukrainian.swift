@@ -157,6 +157,8 @@ extension Strings {
         dimScreenOnLidCloseCaption: "Затемнює екран, коли ви закриваєте кришку, і повертає яскравість, коли відкриваєте її.",
         clamshellBatteryLimitTitle: "Сон від батареї через",
         clamshellBatteryLimitCaption: "Коли кришку закрито й живлення немає, завершує сеанс через цей час, щоб Mac міг заснути.",
+        sleepNowTitle: "Сон зараз",
+        sleepNowCaption: "Одразу переводить Mac у режим сну й відновлює поточний сеанс після пробудження.",
         scrollSection: "Прокрутка",
         invertMouseScroll: "Інвертувати прокрутку миші",
         invertMouseScrollCaption: "Змінює напрямок колеса миші на протилежний.",

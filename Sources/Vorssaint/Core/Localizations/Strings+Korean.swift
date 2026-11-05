@@ -165,6 +165,8 @@ extension Strings {
         dimScreenOnLidCloseCaption: "덮개를 닫으면 화면을 어둡게 하고, 열면 밝기를 원래대로 되돌립니다.",
         clamshellBatteryLimitTitle: "배터리 사용 시 잠자기까지",
         clamshellBatteryLimitCaption: "덮개를 닫고 전원이 없을 때 이 시간이 지나면 세션을 끝내 Mac이 잠자기에 들어가게 합니다.",
+        sleepNowTitle: "지금 잠자기",
+        sleepNowCaption: "Mac을 바로 잠자기 상태로 전환하고 깨어나면 현재 세션을 다시 시작합니다.",
 
         scrollSection: "스크롤",
         invertMouseScroll: "마우스 스크롤 반전",
