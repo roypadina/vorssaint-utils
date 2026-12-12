@@ -147,6 +147,7 @@ final class FanControlService: ObservableObject {
         guard !checkingUnregister, requestInFlight != .replaceRegistration else { return }
         refreshAccessState()
         if accessState == .enabled {
+            if replaceUnreachableRegistration() { return }
             requestStatus(checkRegistration: true)
         } else {
             refreshLocalProbe()
@@ -836,7 +837,33 @@ final class FanControlService: ObservableObject {
         }
     }
 
-    private func replaceReservedRegistration(using reservation: NSXPCConnection) {
+    /// Reinstalling the bundle (rm + copy) leaves the daemon registered to the
+    /// old bundle, which launchd can no longer spawn (copy_bundle_path 0x6f,
+    /// exit 78). Requests to it hang instead of failing, and nothing can
+    /// answer the reserved swap, so re-register once per launch.
+    private func replaceUnreachableRegistration() -> Bool {
+        guard panelIsVisible, AppFeature.fanControl.isAvailable,
+              registrationAttemptedVersion != Self.helperVersion, Self.daemonSpawnFailed else { return false }
+        releaseUnregisterConnection()
+        replaceReservedRegistration(using: nil)
+        return true
+    }
+
+    /// Only launchd can tell a dead registration from a slow or lost reply.
+    private static var daemonSpawnFailed: Bool {
+        let task = Process()
+        task.executableURL = URL(fileURLWithPath: "/bin/launchctl")
+        task.arguments = ["print", "system/\(FanControlIdentifiers.helperID)"]
+        let pipe = Pipe()
+        task.standardOutput = pipe
+        task.standardError = FileHandle.nullDevice
+        guard (try? task.run()) != nil else { return false }
+        let output = pipe.fileHandleForReading.readDataToEndOfFile()
+        task.waitUntilExit()
+        return String(decoding: output, as: UTF8.self).contains("job state = spawn failed")
+    }
+
+    private func replaceReservedRegistration(using reservation: NSXPCConnection?) {
         let current = Self.helperVersion
         registrationAttemptedVersion = current
         // The reservation must outlive the panel and all its requests until
@@ -846,7 +873,7 @@ final class FanControlService: ObservableObject {
         isWorking = true
         Self.appService.unregister { error in
             DispatchQueue.main.async {
-                reservation.invalidate()
+                reservation?.invalidate()
                 guard generation == self.requestGeneration else { return }
                 self.requestInFlight = nil
                 self.isWorking = false

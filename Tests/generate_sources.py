@@ -698,6 +698,7 @@ def main():
           + "extension FanControlResumeContract {\n"
           + declaration("Sources/Vorssaint/Services/FanControl/FanControlXPC.swift", "enum FanControlIPC {")
           + "final class Service: Fixture {\n"
+          + "    static var daemonSpawnFailed: Bool { false }\n"
           + declaration(fan_control, "    func applyConfiguration(_ configuration:")
           .replace("applyConfiguration(configuration, resuming:", "sendConfiguration(configuration, resuming:", 1)
           + declaration(fan_control, "    private func applyConfiguration(_ configuration:")
@@ -714,6 +715,7 @@ def main():
                         "    func refresh()", "    func panelDidAppear()", "    func panelDidDisappear()",
                         "    private func replaceRegistrationIfNeeded(",
                         "    private func replaceReservedRegistration(",
+                        "    private func replaceUnreachableRegistration(",
                         "    func returnToSystem(", "    func forgetResume(", "    private func dismissStop(",
                         "    func resumePreferenceDidChange(",
                         "    private static var resumableConfiguration:", "    private func resume(",
